@@ -1,3 +1,9 @@
+#Stefano Tamayo
+#CMP-131
+#Week 7
+#Lab 1
+#Shipping Charge Calculator
+#10/25/26
 print("=== Fast Freight Shipping Charge Calculator ===")
 
 package_weight = float(input("Enter package weight in kg (over 0 up to 20): "))

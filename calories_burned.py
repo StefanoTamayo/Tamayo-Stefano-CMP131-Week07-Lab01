@@ -1,3 +1,9 @@
+#Stefano Tamayo
+#CMP-131
+#Week 7
+#Lab 1
+#Calories Burned
+#10/25/26
 cal_per_min = 3.6
 mins = 5
 print("Minutes", "Calories")

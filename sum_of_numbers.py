@@ -1,3 +1,9 @@
+#Stefano Tamayo
+#CMP-131
+#Week 7
+#Lab 1
+#Sum of Numbers
+#10/25/26
 number = int(input("Enter a positive integer: "))
 
 while number <= 0:
